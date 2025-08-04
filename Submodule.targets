@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup Condition="'$(LangVersion)' == '10.0' or '$(MaxSupportedLangVersion)' == '10.0'">
+    <DefineConstants>$(DefineConstants);CSHARP_10</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(LangVersion)' == '12.0' or '$(MaxSupportedLangVersion)' == '12.0'">
+    <DefineConstants>$(DefineConstants);CSHARP_12</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(LangVersion)' == '13.0' or '$(MaxSupportedLangVersion)' == '13.0'">
+    <DefineConstants>$(DefineConstants);CSHARP_13</DefineConstants>
+  </PropertyGroup>
+</Project>
